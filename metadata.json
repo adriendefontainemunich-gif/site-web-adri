@@ -1,0 +1,6 @@
+{
+  "name": "Adri — Assistant Vocal d'Adrien Defontaine",
+  "description": "Assistant vocal trilingue (français, anglais, allemand) d'Adrien Defontaine, propulsé par Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
